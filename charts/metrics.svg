@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="217.32558661213346" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="217.32558661213346" y="0" width="213.48352033282444" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="430.80910694495793" y="0" width="199.60478391992748" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="630.4138908648854" y="0" width="102.9078546688472" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="733.3217455337326" y="0" width="75.99374530595975" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="809.3154908396924" y="0" width="62.57484041880869" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="871.8903312585011" y="0" width="33.16417676725628" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="905.0545080257574" y="0" width="14.945491974242687" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="216.25537578889933" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="216.25537578889933" y="0" width="213.851136853692" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="430.1065126425913" y="0" width="198.62183845340186" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="628.7283510959932" y="0" width="104.9527329792016" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="733.6810840751948" y="0" width="75.61951726409697" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="809.3006013392918" y="0" width="62.26669321662085" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="871.5672945559127" y="0" width="33.5608119242133" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="905.128106480126" y="0" width="14.871893519874128" height="8" fill="#336790"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                             </div>
                             <small>
                                 <div>4.38 MB</div>
-                                <div>23.62%</div>
+                                <div>23.51%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>1.53 MB</div>
-                                <div>8.26%</div>
+                                <div>8.22%</div>
                             </small>
                         </div>
                     </section>
@@ -66,8 +66,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>4.30 MB</div>
-                                <div>23.2%</div>
+                                <div>4.33 MB</div>
+                                <div>23.24%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -79,7 +79,7 @@
                             </div>
                             <small>
                                 <div>1.26 MB</div>
-                                <div>6.8%</div>
+                                <div>6.77%</div>
                             </small>
                         </div>
                     </section>
@@ -93,7 +93,7 @@
                             </div>
                             <small>
                                 <div>4.02 MB</div>
-                                <div>21.7%</div>
+                                <div>21.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -104,8 +104,8 @@
                                 CSS
                             </div>
                             <small>
-                                <div>668 kB</div>
-                                <div>3.6%</div>
+                                <div>679 kB</div>
+                                <div>3.65%</div>
                             </small>
                         </div>
                     </section>
@@ -118,8 +118,8 @@
                                 HTML
                             </div>
                             <small>
-                                <div>2.07 MB</div>
-                                <div>11.19%</div>
+                                <div>2.13 MB</div>
+                                <div>11.41%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -151,13 +151,8 @@
                             <div class="entry">
                                 <span class="value">3</span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                16
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 17
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -218,6 +213,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 29
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                30
                             </div>
                         </div>
                     </section>
@@ -227,13 +227,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                16
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 17
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -294,6 +289,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 29
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                30
                             </div>
                         </div>
                     </section>
