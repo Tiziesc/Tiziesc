@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" font-family="'Segoe UI', Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-labelledby="ttl">
-<title id="ttl">Líneas netas escritas, velas diarias: cierre de 564.350 líneas el 04/12/2026</title>
+<title id="ttl">Líneas netas escritas, velas diarias: cierre de 564.358 líneas el 04/12/2026</title>
 <style>text{font-variant-numeric:tabular-nums}</style>
 <defs><clipPath id="pane"><rect width="776" height="392"/></clipPath></defs>
 <g stroke="#dce1e4" shape-rendering="crispEdges">
@@ -69,7 +69,7 @@
 <rect x="703" y="387" width="8" height="5" fill="#b3daba"/>
 <rect x="716" y="375" width="8" height="17" fill="#b3daba"/>
 <rect x="728" y="332" width="8" height="60" fill="#b3daba"/>
-<rect x="741" y="390" width="8" height="2" fill="#b3daba"/>
+<rect x="741" y="389" width="8" height="3" fill="#b3daba"/>
 <line x1="6.5" x2="6.5" y1="310" y2="313" stroke="#41a352"/>
 <rect x="2" y="311" width="8" height="2" fill="#41a352"/>
 <line x1="19.5" x2="19.5" y1="304" y2="311" stroke="#41a352"/>
@@ -213,10 +213,10 @@
 <text x="632" y="412" font-size="12.8" font-weight="400" text-anchor="middle" fill="#5b6b74">21</text>
 <text x="695" y="412" font-size="12.8" font-weight="400" text-anchor="middle" fill="#5b6b74">30</text>
 <rect x="778" y="82.5" width="60" height="20" rx="4" fill="#41a352"/>
-<text x="784" y="97.0" font-size="12.8" font-weight="600" fill="#0b0f13">564.350</text>
+<text x="784" y="97.0" font-size="12.8" font-weight="600" fill="#0b0f13">564.358</text>
 <text x="0" y="20" font-size="16" fill="#16212a"><tspan font-weight="600">Líneas netas escritas</tspan><tspan dx="12" font-size="12.8" fill="#5b6b74">Diario · al 04/12/2026</tspan></text>
 <path d="M0,10 l5,-8 l5,8 z" transform="translate(0 32)" fill="#41a352"/>
-<text x="16" y="43" font-size="12.8" fill="#5b6b74">Cierre<tspan dx="4" fill="#16212a" font-weight="500">564.350</tspan><tspan dx="4" fill="#16212a">+7 (+0,00 %)</tspan><tspan dx="16">Apertura</tspan><tspan dx="4" fill="#16212a">564.343</tspan><tspan dx="12">Máximo</tspan><tspan dx="4" fill="#16212a">564.351</tspan><tspan dx="12">Mínimo</tspan><tspan dx="4" fill="#16212a">564.342</tspan><tspan dx="12">Volumen</tspan><tspan dx="4" fill="#16212a">1 commit</tspan></text>
+<text x="16" y="43" font-size="12.8" fill="#5b6b74">Cierre<tspan dx="4" fill="#16212a" font-weight="500">564.358</tspan><tspan dx="4" fill="#16212a">+15 (+0,00 %)</tspan><tspan dx="16">Apertura</tspan><tspan dx="4" fill="#16212a">564.343</tspan><tspan dx="12">Máximo</tspan><tspan dx="4" fill="#16212a">564.360</tspan><tspan dx="12">Mínimo</tspan><tspan dx="4" fill="#16212a">564.341</tspan><tspan dx="12">Volumen</tspan><tspan dx="4" fill="#16212a">2 commits</tspan></text>
 <line x1="0" x2="10" y1="58" y2="58" stroke="#2075c0" stroke-width="2" stroke-linecap="round"/>
-<text x="16" y="62" font-size="12.8" fill="#5b6b74">Media móvil de 9 sesiones<tspan dx="4" fill="#16212a">519.702</tspan></text>
+<text x="16" y="62" font-size="12.8" fill="#5b6b74">Media móvil de 9 sesiones<tspan dx="4" fill="#16212a">519.703</tspan></text>
 </svg>
